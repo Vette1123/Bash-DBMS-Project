@@ -28,3 +28,7 @@ State is stored under a `DBMS/` folder created next to the script. Each database
 ## Notes
 
 This was an academic exercise to model a tiny relational system without any actual database engine. It was useful for learning Bash control flow, file I/O and regex validation.
+
+---
+
+Built by [Mohamed Gado](https://www.mohamedgado.com) ([project page](https://www.mohamedgado.com/projects/bash-dbms-project)).
